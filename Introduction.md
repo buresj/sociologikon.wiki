@@ -1,6 +1,6 @@
-Welcome to the Sociocake wiki!
+Welcome to the Sociologikon wiki!
 
-**Sociocake project has three goals: **
+**Sociologikon project has three goals: **
 
 1. Help students of sociology to easily look at what works where written, so they find either an inspiration or to understand better what could be in the work achieved. In that regard, the accessibility of the final work can be then understood. 
 
